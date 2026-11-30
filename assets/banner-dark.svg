@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1F242D" stroke-width="1" />
+    </pattern>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="fill-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="16" fill="#0F1117" />
+  <rect width="1200" height="240" rx="16" fill="url(#grid-dark)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="15.25" fill="none" stroke="#242933" stroke-width="1.5" />
+
+  
+  <path d="M 680 195 C 750 195, 780 148, 845 148 C 905 148, 935 80, 995 86 C 1055 92, 1090 125, 1180 65 L 1180 240 L 680 240 Z" fill="url(#fill-dark)" />
+  <path d="M 680 195 C 750 195, 780 148, 845 148 C 905 148, 935 80, 995 86 C 1055 92, 1090 125, 1180 65" fill="none" stroke="url(#accent-dark)" stroke-width="2" />
+  <circle cx="995" cy="86" r="4" fill="#60A5FA" />
+  <circle cx="995" cy="86" r="10" fill="#3B82F6" fill-opacity="0.2" />
+
+  
+  <text x="64" y="84" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="2.5">BRAGANÇA · PORTUGAL</text>
+  <text x="64" y="138" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1">João Lage</text>
+  <text x="64" y="176" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Informatics &amp; Computing Engineering @ FEUP · Team Lead @ Formula Air FEUP</text>
+</svg>
